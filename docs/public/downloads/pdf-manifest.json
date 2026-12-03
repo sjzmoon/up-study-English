@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "format": "PDF 1.7",
+  "pageSize": "6 × 9.6 in",
+  "scope": "Main manuscript, glossary, and toolkit; archive and word lists remain online-only.",
+  "inspector": {
+    "name": "pypdf",
+    "version": "6.16.2"
+  },
+  "outputs": {
+    "zh-CN": {
+      "file": "life-level-up-guide-zh.pdf",
+      "language": "zh-CN",
+      "pages": 455,
+      "chapters": 88,
+      "bytes": 5241680,
+      "sha256": "62dfc6ed3b834fdbc53343c36b1347d488abc065e09af6f78cdda6a12fd5dc87",
+      "sourceEpubSha256": "cd8f6c69e0f6e7a82d5957e160f91b0f5d62c2bb213d7f839c2988583fc4ee16",
+      "semanticSha256": "1d4416d301d857363500a21c4b5ac2cb24dce1b570e05c45a1abc43b7b701dae",
+      "outlineEntries": 1023,
+      "linkAnnotations": 1171,
+      "images": 21,
+      "fonts": [
+        {
+          "name": "Helvetica",
+          "subtype": "Type1",
+          "embedded": false
+        },
+        {
+          "name": "NotoSans-Regular",
+          "subtype": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "NotoSerifSC-Bold",
+          "subtype": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "NotoSerifSC-Regular",
+          "subtype": "TrueType",
+          "embedded": true
+        }
+      ]
+    },
+    "en-US": {
+      "file": "life-level-up-guide-en.pdf",
+      "language": "en-US",
+      "pages": 573,
+      "chapters": 88,
+      "bytes": 4435271,
+      "sha256": "4fc4916475495e5481d9568ab3bbf30cc65798920ce63b3bbbfa7071dada62db",
+      "sourceEpubSha256": "ecbe61cc38cecbb77dbe4647197b5b324f3f35bdb6f28031d32edb0fded14926",
+      "semanticSha256": "11818e286741816a6b314bea417fc9839bb74cf663672098e5343d7836d1e297",
+      "outlineEntries": 1023,
+      "linkAnnotations": 1280,
+      "images": 21,
+      "fonts": [
+        {
+          "name": "Helvetica",
+          "subtype": "Type1",
+          "embedded": false
+        },
+        {
+          "name": "NotoSans-Regular",
+          "subtype": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "NotoSerifSC-Bold",
+          "subtype": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "NotoSerifSC-Regular",
+          "subtype": "TrueType",
+          "embedded": true
+        }
+      ]
+    }
+  }
+}

@@ -1,169 +1,139 @@
-<!-- English version -->
+---
+title: "Still Here: A Field Guide to Beginning Again"
+description: A bilingual open manuscript about failure, recovery, and relearning — with English, AI, real work, and evidence, from Life Level-up Guide.
+updated: 2026-11-23
+---
 
-English | <a href="#/">中文</a>
+# Still Here
 
-# Life Level-up Guide
+[中文](../) | English
 
-An open guide for English learning, AI-era skill building, writing, entrepreneurship, recovery after failure, and long-term personal growth.
+**By Han Xiankai**
 
-The Chinese version is the main edition. This English version keeps the same homepage structure and links to the translated English chapters where they exist; some personal essays and archive pages remain Chinese-first.
+**A Field Guide to Beginning Again.**
 
-If you only want to improve your English, start with the English learning path. If you are looking for a broader way to rebuild discipline, learning rhythm, and long-term momentum, read it as a life level-up map.
+<img src="/assets/cover-portrait-en.png" alt="Still Here: A Field Guide to Beginning Again cover" width="360" height="576" />
 
-This guide does not sell anxiety or promise shortcuts. It aims to give you three practical things: an executable English learning system, a practical way to learn and upgrade skills with AI, and a real case study of starting again after difficult years.
+This is not a book about winning. It is one ordinary person's account of how to stop falling after a company collapses, a body breaks, and relationships strain — and then how to begin learning again through English, AI, real work, and ninety days that answer to evidence.
 
-## What You Get
+There is no curve that only rises. There is failure, insomnia, going home, doctors, and apologies; there are also pages read again, sentences written, and small things delivered. Progress, most of the time, means sweeping the floor, saying what needs to be said, and finishing the next step that can honestly be finished today.
 
-- **A clear English learning path**: mindset, vocabulary, listening, reading, speaking, writing, and AI-assisted English practice.
-- **A practical AI workflow**: how to use tools such as Gemini, ChatGPT, Claude, NotebookLM, Perplexity, and DeepL Write inside goal-driven learning loops.
-- **A personal recovery case**: learning, entrepreneurship, failure, health collapse, and starting again placed on one honest timeline.
-- **Long-term reference material**: word lists, learning resources, AI resources, archived writing, and personal essays.
+**What this book is:** a bilingual manuscript centred on recovery, a testable learning method, a set of copyable worksheets, and a path that starts at five minutes, retests by chapter, and looks back after ninety days.
 
-## Who This Is For
+**What it is not:** a success formula, medical or therapeutic advice, or a course that requires you to check in.
 
-- Learners who want to improve English but keep getting stuck on vocabulary, listening, speaking, or writing.
-- Learners who want to use AI as a real learning partner instead of a one-off translator or writing shortcut.
-- People who want to rebuild their learning rhythm, action system, and long-term growth process.
-- Readers interested in entrepreneurship, writing, failure recovery, and personal reflection.
-- People who are tired of saving resources without turning them into ability, output, or results.
+<div class="book-meta" aria-label="Book information">
+  <span>First edition 1.1.0 · continuously updated</span>
+  <a href="./book-downloads">Download center</a>
+  <a href="../public/downloads/life-level-up-guide-en.epub" download>Download English EPUB</a>
+  <a href="../public/downloads/life-level-up-guide-zh.epub" download>下载中文 EPUB</a>
+  <a href="../public/downloads/life-level-up-guide-en.pdf" download>Download English PDF</a>
+  <a href="../public/downloads/life-level-up-guide-zh.pdf" download>下载中文 PDF</a>
+  <a href="https://github.com/byoungd/up">Source and corrections</a>
+  <a href="./templates/reader-field-note">Reader field note</a>
+  <a href="https://github.com/byoungd/up/blob/main/CITATION.cff">Citation format</a>
+  <a href="https://creativecommons.org/licenses/by-nc/4.0/">Text CC BY-NC 4.0</a>
+</div>
 
-## Recommended Path
+<div class="quick-start" aria-labelledby="quick-start-title-en">
+  <div class="quick-start-heading">
+    <span class="quick-start-kicker">Start here</span>
+    <h2 id="quick-start-title-en">Choose one entrance; do not move the whole book into today</h2>
+    <p>If this is your first visit, choose the entrance closest to where you are, finish one small thing, and let the result point to the next page.</p>
+  </div>
+  <div class="quick-start-actions">
+    <a class="quick-start-action" href="./threads/part-0/prologue"><strong>Read the prologue: it begins with a fall</strong><span>A hot-pot restaurant in 2022, a frozen bank card, and the room back home that became the real starting point.</span></a>
+    <a class="quick-start-action" href="./threads/part-2/my-story"><strong>Read my story</strong><span>A failed company, a body out of control, strained relationships, and how starting again actually looked.</span></a>
+    <a class="quick-start-action" href="./reference/reading-map"><strong>Enter by the problem in front of you</strong><span>Seven doorways: restarting, one English skill, an overseas job, resources without artifacts, records without change, helping a learner, low capacity.</span></a>
+  </div>
+  <p class="quick-start-cycle">Want a full cycle? Start with the <a href="./templates/90-day-cycle">90-Day Cycle Map</a> and bring one practice into real work and life.</p>
+</div>
 
-You do not need to read everything from top to bottom. Choose the line that matches your current problem:
+## Who This Book Is For
 
-1. **English learning**: start with [Understanding](threads/part-1/1-understanding.md) and [Vocabulary](threads/part-1/2-vocabulary.md); use [Listening](threads/part-1/3-listening.md) and [Reading](threads/part-1/4-reading.md) for input; use [Speaking](threads/part-1/5-speaking.md) and [Writing](threads/part-1/6-writing.md) when you understand more than you can express.
-2. **AI learning and skill building**: read [Learning Anything with AI](threads/part-3/1-ai-learning.md) if you want to use AI for programming, writing, exams, industry research, or work output; then read [Learning English with AI](threads/part-1/7-ai.md) for the English-specific workflow.
-3. **Personal recovery and entrepreneurship**: read [My Story](threads/part-4/my-story.md), <a href="#/threads/part-2/entrepreneurship">Entrepreneurship</a>, and the <a href="#/threads/archive/README">Old Blog Archive</a> if you want the life background behind the guide.
+- People who want to begin again and do not know which page to start from;
+- Self-directed learners who need English for real tasks, not only an exam guide;
+- People using AI for real work who do not want to hand over judgment, sources, and privacy with it;
+- People coming out of failure, interruption, or a long low season, who need to catch themselves first;
+- Parents and teachers who want to support a learner without imposing an adult's pace.
 
-If you want the fastest useful start, do three things today: read [Understanding](threads/part-1/1-understanding.md), choose one concrete learning goal, and use [Learning Anything with AI](threads/part-3/1-ai-learning.md) to design a one-week practice plan.
+If you are looking for a quick formula, a complete English curriculum, or clinical treatment advice, this may not be the right entrance. The full boundaries are in [Who This Book Is For — and Not For](./threads/part-0/for-whom).
 
-## How to Use This Guide
+## How the Book Unfolds
 
-- **First pass**: choose one of the three lines above instead of opening every link.
-- **Goal-based lookup**: treat chapters as a toolbox for vocabulary, listening, AI learning, writing, or recovery after failure.
-- **Weekly execution**: pick one small goal, read one chapter, do one exercise, and leave one visible output.
-- **Review later**: return after a few weeks; the same chapter often answers a different question once your situation changes.
+The book follows one route you can travel in both directions: catch yourself first, learn again, let tools amplify what you can do, and entrust the change to time.
 
-## Life Level-up Map
+| Part | The question it asks | Representative entry |
+| --- | --- | --- |
+| Prologue and how to read | Where do I enter, and why would I begin again? | [Prologue](./threads/part-0/prologue) · [How to Read This Book](./threads/part-0/reader-guide) |
+| Part I: Return to Life | How do failure, the body, relationships, work, and choice fit back into one life? | [Part introduction](./threads/part-2/return-to-life) · [My Story](./threads/part-2/my-story) |
+| Part II: Learning Again, Opening Input | How do I rebuild learning through English as one concrete training ground? | [Part introduction](./threads/part-1/open-input) · [CEFR self-check](./threads/part-1/0-cefr) |
+| Part III: Amplify Ability | How do I use AI without outsourcing attention and judgment? | [Learning Anything with AI](./threads/part-3/1-ai-learning) · [Evidence](./threads/part-3/5-evidence-and-transfer) |
+| Part IV: Practice and Recovery | How does learning return to the body, the family, and the day? | [Part introduction](./threads/part-4/practice-and-recovery) · [First week](./threads/part-4/week-1) |
+| Part V: Long-Term Action | How does one cycle enter real work and still echo after ninety days? | [Part introduction](./threads/part-5/long-term-action) · [90-Day Action Plan](./threads/part-5/90-day-plan) |
+| Part VI and Afterword | How do I understand, care for, improve, and stay with myself? | [Being Your Own Lifelong Friend](./threads/part-6/1-understanding-yourself) · [Afterword](./threads/part-6/afterword) |
 
-The underlying path is simple: open your input, train your output, then test your ability in real life.
+When a term is unclear, open the [Glossary](./reference/glossary). To enter by one problem, open the [Reading Map](./reference/reading-map); the full structure and three reading routes are in the [Book Roadmap](./threads/part-0/roadmap).
 
-1. **Open input**: use English to reach a wider information world; use reading and listening to expand what you can notice.
-2. **Train output**: use speaking, writing, retelling, projects, and AI feedback to turn “I understand” into “I can explain, build, and communicate.”
-3. **Create artifacts**: turn learning into articles, projects, reports, products, courses, or real conversations instead of leaving it in saved links.
-4. **Review your life**: place failure, relationships, health, work, and choices on one timeline, then extract better judgment for the next stage.
-5. **Serve reality**: use your ability in work, entrepreneurship, family, local communities, industries, and concrete human problems.
+## Bring One Page Back to Today
 
-## English Learning Path
+Lifelong learning is not opening ten courses at once. It is letting one page become a small reality today:
 
-### Starting Point: Calibrate the Direction
+1. **Write down the problem in front of you.** In [Learning State](./templates/learning-state), record what you already know, what is missing, and what counts as complete. If the problem concerns capacity, relationships, or recovery, use the [Life Practice Toolkit](./templates/life-practice-toolkit).
+2. **Complete one visible action.** Ask AI to help break it down, but check the sources and make the choice yourself. Leave notes, code, a recording, an email, feedback, or another real output — not only a saved chat.
+3. **Come back and check whether it actually carried anything.** Retest on the chapter's cycle, then use the [Weekly Review](./templates/weekly-review) or the [90-Day Cycle Map](./templates/90-day-cycle) to decide whether the next step is worth continuing.
 
-[![understanding](../assets/understanding-en@2x.svg)](threads/part-1/1-understanding.md)
+If you find an error, a translation difference, or a reproducible result, tell us through the [issue templates](https://github.com/byoungd/up/issues/new/choose). If this guide helped you finish something real, you can also [star the repository](https://github.com/byoungd/up) so more learners can find it.
 
-- [Understanding](threads/part-1/1-understanding.md): why you are learning, where you want to use English, and how to avoid replacing progress with anxiety.
+## For Those Still on the Way
 
-[![vocabulary](../assets/vocabulary-en@2x.svg)](threads/part-1/2-vocabulary.md)
+### For Younger Readers
 
-- [Vocabulary](threads/part-1/2-vocabulary.md): vocabulary size, memory methods, review rhythm, and pronunciation awareness.
+You do not have to find a permanently correct direction in your twenties. Many directions appear only after a few small projects, several kinds of work, and a few results you had to carry. More reliable than choosing a perfect track is keeping the ability to learn, deliver, and turn.
 
-### Input: Make English Part of Daily Life
+If career anxiety keeps you collecting courses, certificates, and success stories, try a two-week project instead: solve one problem for someone near you, build one tool that runs, finish one article with sources, or improve one process for a real user. The project may fail, but it will tell you what you like, what you lack, whether you can deliver, and whether anyone wants to use it again.
 
-[![listening](../assets/listening-en@2x.svg)](threads/part-1/3-listening.md)
+### For Those in a Low Season
 
-- [Listening](threads/part-1/3-listening.md): intensive listening, extensive listening, suitable materials, and the bridge toward native-speed content.
+Job loss, a failed venture, the end of a relationship, damaged health, and long confusion all take a real toll. A low season is not an exam you must win immediately. What you can do today may be sleeping one relatively complete night, eating a meal, going outside, or telling one trusted person, “I need help now.” These things matter on their own. They do not have to be packaged first as a growth report.
 
-[![reading](../assets/reading-en@2x.svg)](threads/part-1/4-reading.md)
+A pause is not giving up, asking for help is not weakness, and recalibrating is not going backwards. When strength returns, decide whether to add weight. The personal stories here are not medical or therapeutic advice. If low mood, insomnia, despair, or dangerous thoughts persist, contact someone you trust and seek qualified local medical or psychological support. Safety first; growth after.
 
-- [Reading](threads/part-1/4-reading.md): original books, English documentation, and English-speaking communities.
+## Author and Real Practice
 
-### Output: Turn Understanding Into Expression
+My name is Han Xiankai. This project began in 2017 as the *Ridiculous English Learning Guide* and later entered learning, development, enterprise services, business experiments, and ordinary life. The methods are tested in these settings, while identity, commercial relationships, capability, and revenue remain explicit. The evidence is the work, the users, the cost, and the time.
 
-[![speaking](../assets/speaking-en@2x.svg)](threads/part-1/5-speaking.md)
+A method only proves itself when it enters life. Relationships end and may begin again; work changes; learning gains new meaning when it meets real people.
 
-- [Speaking](threads/part-1/5-speaking.md): pronunciation, reading aloud, real conversations, and preparing common answers.
+Products, company visits, and real projects are collected in [Author Projects and Practice](./projects), where the author's involvement, purpose, update date, and non-sponsorship are labelled. Third-party entry points are in the [resource directory](./resources); they are optional and do not imply that the book or the author endorses their safety, quality, or compliance.
 
-[![writing](../assets/writing-en@2x.svg)](threads/part-1/6-writing.md)
+<div class="latest-updates">
+  <figure class="latest-update">
+    <img src="/assets/latest/fourth-marriage.webp" alt="Han Xiankai and his partner at their fourth wedding" width="1320" height="1642" loading="lazy" decoding="async" fetchpriority="low" />
+    <figcaption><strong>Fourth wedding photo</strong>On love and marriage: love is not only a moment of feeling, but the daily choosing, respecting, carrying, and growing together.</figcaption>
+  </figure>
+  <figure class="latest-update">
+    <img class="latest-update-visit-photo" src="/assets/latest/current-qwen.jpg" alt="Han Xiankai visiting a Qwen model demonstration at Alibaba" width="1706" height="1279" loading="lazy" decoding="async" fetchpriority="low" />
+    <figcaption><strong>Visiting Alibaba</strong>A study visit in Hangzhou, where I saw the Qwen model demonstration on site.</figcaption>
+  </figure>
+</div>
 
-- [Writing](threads/part-1/6-writing.md): reading, practice, discussion, tools, and clearer everyday expression.
+### Continue on Douyin
 
-### English Scenario: Use AI as a Training Partner
+Scan the code to follow the Douyin account **法海韩先凯 (Douyin ID: 72581209403)** for short content on English practice, AI collaboration, real projects, and beginning again. The QR code only points to a public account; this site has no advertising, analytics scripts, or trackers, and the code collects no visitor data. Without a camera, search the name or the ID `72581209403` in Douyin.
 
-- [Learning English with AI](threads/part-1/7-ai.md): apply the general AI learning loop to English listening, speaking, reading, writing, vocabulary, and exam or workplace scenarios.
+<figure class="author-social-card">
+  <img src="/assets/creator-douyin.jpg" alt="Douyin account QR code: follow the author for English, AI, and growth practice" width="360" height="538" loading="lazy" decoding="async" />
+  <figcaption>Public account QR code provided by the author; image metadata has been removed.</figcaption>
+</figure>
 
-## AI Learning and Skill Building
+## Reading, Downloads, and Shared Revision
 
-- [Learning Anything with AI](threads/part-3/1-ai-learning.md): use AI as a system for goals, materials, explanation, output, feedback, review, and project delivery across programming, writing, exams, industry research, and work output.
+- This is an open-content project, not OSI open source: the text and author content are **CC BY-NC 4.0**; site configuration, checks, and build scripts are **MIT**. See the [licence notes](https://github.com/byoungd/up/blob/main/LICENSE.md).
+- Sources, images, and third-party material and their permission status are recorded in [ATTRIBUTIONS](https://github.com/byoungd/up/blob/main/ATTRIBUTIONS.md); the consolidated list is the appendix [Bibliography](./reference/bibliography).
+- Before contributing, read [CONTRIBUTING](https://github.com/byoungd/up/blob/main/CONTRIBUTING.md), [中文贡献指南](https://github.com/byoungd/up/blob/main/CONTRIBUTING.zh-CN.md), and the [Code of Conduct](https://github.com/byoungd/up/blob/main/CODE_OF_CONDUCT.md).
+- Verification dates for products and services follow each page and [ATTRIBUTIONS](https://github.com/byoungd/up/blob/main/ATTRIBUTIONS.md). Capabilities, availability, and compliance remain governed by official pages, formal agreements, and actual acceptance.
 
-## Extended Content
+Read online: [GitHub Pages](https://byoungd.github.io/up/en/) · [GitHub repository](https://github.com/byoungd/up) · Chinese edition: [人生进阶指南](../).
 
-[![Others](../assets/Others-en@2x.svg)](threads/part-2/x-misc.md)
-
-- <a href="#/threads/word-list/Common">Word Lists</a>: vocabulary lists for general English, programming languages, Prompt, and Vibe Coding.
-- [Misc](threads/part-2/x-misc.md): notes on learning, bootcamps, devices, and personal experience.
-- [Week 1](threads/part-4/week-1.md): English practice content about sleep, lifestyle, and stress.
-
-## AI Practice and Real-World Work
-
-The Chinese edition contains more up-to-date notes about my AI practice in China, including [token.love](https://token.love), [ku0.com](https://ku0.com), and recent work around AI for the real economy.
-
-The important question is not which model is fashionable this week. The important question is how ordinary people can use AI to improve learning speed, output quality, work productivity, and business judgment.
-
-On June 16, 2026, I visited Alibaba Cloud headquarters in Hangzhou as chairman of China Token Cloud Computing Co., Ltd. That visit strengthened one belief: useful AI should not stay inside concepts or demos. It should enter real industries, real communities, and ordinary daily life.
-
-For Chinese updates, you can follow my Douyin account: `词元云韩先凯` (`72581209403`). I share notes on AI for the real economy, English learning, and personal growth there.
-
-![Douyin QR code for 词元云韩先凯](../assets/douyin-qr.png)
-
-## Personal Background
-
-This guide began with one specific question.
-
-In early July 2017, `W.`, who was preparing for TOEFL, asked me:
-
-**How can I learn English efficiently?**
-
-I first wrote down a few practical notes, then gradually expanded them into this guide. English is still the starting point, but the larger question is how a person learns, recovers, and keeps moving after difficult years.
-
-Dedicated to my once-beloved `W.` Some stories belong near the beginning; others are better read when you want the background.
-
-> We each live in our own past. It takes one minute to get to know someone, one hour to like them, one day to fall in love with them, yet it can take a lifetime to forget them.
-
-Related reading:
-
-- [My Story](threads/part-4/my-story.md): entrepreneurship failure, health collapse, returning home, and starting again.
-- <a href="#/threads/part-2/entrepreneurship">Entrepreneurship</a>: Chinese-only essay about ambition, cash flow, responsibility, and mission.
-- <a href="#/threads/archive/README">Old Blog Archive</a>: Chinese-only older writing and recovered archive posts.
-
-## Why Bookmark It
-
-This is not a one-time article. It is a notebook that keeps growing with tools, experience, and time. It will keep updating, and it is worth returning to every so often — the place that blocked you last time may have opened up by the next.
-
-If it helps you, save it, share it, or send one chapter to a friend who is stuck. Good writing should not stay in a browser tab; it should turn into action.
-
-## English Proficiency Levels
-
-![CEFR](../assets/CEFR-en@2x.svg)
-
-> Source: [Global scale - Table 1 (CEFR 3.3): Common Reference levels](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale)
-
-## Features
-
-![Features](../assets/feature-en.svg)
-
-## Online Reading
-
-- GitHub Pages: https://byoungd.github.io/up/#/
-- Chinese (Zhihu): https://zhuanlan.zhihu.com/p/444211376
-- GitHub repository: https://github.com/byoungd/up
-
-## Reprint
-
-If you repost this guide, please credit the author and include the GitHub link. Thank you.
-
-## License
-
-This work is licensed under CC BY-NC 4.0.
-
-## Note
-
-This guide does not accept donations or sponsorship.
+If you do one thing today, create a [Learning State](./templates/learning-state) page and write down the problem you face, the clues at hand, and the next smallest task. Do not wait for the road to widen before you start. Many roads appear only after the foot lands.
